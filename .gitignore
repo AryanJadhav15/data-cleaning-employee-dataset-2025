@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+# Jupyter
+.virtual_documents/
+.ipynb_checkpoints/
+# VS Code
+.vscode/
+# Virtual Envs
+anaconda_projects/
+# System
+.DS_Store
+# pdf
+*.pdf
